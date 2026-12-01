@@ -1,7 +1,15 @@
 import unittest
-from topologia import topologia_exemplo, Rede
+import sys
+from pathlib import Path
+
+
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 from lsdb import LSDB, montar_lsdb
+from topologia import topologia_exemplo, Rede
 from lsa import LSA
+
+
 
 
 class TesteLSDB(unittest.TestCase):
